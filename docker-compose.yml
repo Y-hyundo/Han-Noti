@@ -1,0 +1,27 @@
+version: '3.8'
+services:
+  # eClass 스크래핑 및 공지사항 저장을 위한 메인 DB
+  postgres_db:
+    image: postgres:15
+    container_name: hannoti-postgres
+    environment:
+      POSTGRES_USER: 'admin'
+      POSTGRES_PASSWORD: 'password'
+      POSTGRES_DB: 'hannoti_db'
+    ports:
+      - '5432:5432'
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+
+  # AI 분류 결과 캐싱 및 세션 관리를 위한 Redis
+  redis_cache:
+    image: redis:7-alpine
+    container_name: hannoti-redis
+    ports:
+      - '6379:6379'
+    volumes:
+      - redis-data:/data
+
+volumes:
+  postgres-data:
+  redis-data:

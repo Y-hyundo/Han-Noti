@@ -1,0 +1,3 @@
+packages:
+  - 'frontend'    # 'apps/*' 대신 'frontend'를 직접 지정
+  - 'services/*'  # BFF, Core API 등 백엔드 서비스
