@@ -1,13 +1,13 @@
-# Hansential
+# Han-Noti
 
-> **Hansung + Essential = Hansential**  
+> **Hansung + Notification = Han-Noti**  
 > 한성대 학생들에게 꼭 필요한, 단 하나의 필수 알림 서비스
 
 ---
 
 ## 📱 서비스 소개
 
-**Hansential**은 한성대학교 학생들을 위한 **스마트 알림 플랫폼**입니다.  
+**Han-Noti**은 한성대학교 학생들을 위한 **스마트 알림 플랫폼**입니다.  
 학교의 각종 공지사항과 e-Class 일정을 자동으로 분석하고,  
 사용자에게 **진짜 필요한 정보만 빠르고 정확하게 전달**합니다.
 
@@ -41,11 +41,11 @@
 
 ## 💡 브랜드 스토리
 
-> “Hansung + Essential = Hansential”  
+> "Hansung + Notification = Han-Noti" 
 > 한성대학교의 모든 구성원이 **‘본질적인 정보만 받는 편안한 경험’**을 누릴 수 있도록  
 > Hansential은 복잡한 캠퍼스 정보 속에서 꼭 필요한 것만을 선별합니다.  
 
-**Hansential**은 단순한 알림 앱이 아니라,  
+**Han-Noti**은 단순한 알림 앱이 아니라,  
 학생의 시간을 아껴주는 **캠퍼스 라이프 어시스턴트**입니다.
 
 ---
@@ -60,8 +60,8 @@
 
 ## 🎨 브랜드 아이덴티티
 
-- **앱 이름:** Hansential  
-- **의미:** Hansung + Essential  
+- **앱 이름:** Han-Noti
+- **의미:** Hansung + Notification  
 - **컬러 테마:** 파랑 & 흰색  
 - **디자인 키워드:** 미니멀, 신뢰감, 직관성, 입체감  
 
