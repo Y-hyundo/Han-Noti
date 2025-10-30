@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "Han-Noti",
+    "slug": "Han-Noti",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/HAN_Noti_LOGO-None_background.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/HAN_Noti_LOGO-None_background.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.Han-Noti",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/HAN_Noti_LOGO-None_background.png",
+        "backgroundColor": "#000000"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.anonymous.Han-Noti"
+    },
+    "web": {
+      "favicon": "./assets/images/fHAN_Noti_LOGO-None_background.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-router",
+      "expo-web-browser"
+    ],
+    "scheme": "Han-Noti",
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {}
+    }
+  }
+}
